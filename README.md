@@ -61,7 +61,7 @@ Além das aulas numeradas, a disciplina também teve avaliações práticas pont
 
 ## Trabalho Final
 
-O Trabalho Final da disciplina — um jogo de Campo Minado em Python, com placar persistente em arquivo — foi grande o suficiente para justificar um repositório próprio, em vez de ficar como mais uma pasta de aula aqui: **[campo-minado-python](https://github.com/DiegoBessas/campo-minado-python)** *(atualize este link após criar o repositório)*.
+O Trabalho Final da disciplina — um jogo de Campo Minado em Python, com placar persistente em arquivo — foi grande o suficiente para justificar um repositório próprio, em vez de ficar como mais uma pasta de aula aqui: **[campo-minado-python](https://github.com/DiegoBessas/campo-minado-python)**.
 
 ## Como executar os programas
 
